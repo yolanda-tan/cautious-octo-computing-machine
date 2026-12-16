@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+
+# times linear phase only
+/usr/bin/time -v \
+antsRegistration_affine_SyN.sh --skip-nonlinear \
+<scan 1> <scan2>
+test_output &> linear_time
+
+# remember to delete any outputs
+
+# times nonlinear phase only
+/usr/bin/time -v \
+antsRegistration_affine_SyN.sh --skip-linear \
+<scan 1> <scan2>
+test_output &> nonlinear_time
+
+
+
