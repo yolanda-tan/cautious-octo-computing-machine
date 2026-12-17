@@ -4,9 +4,9 @@
    https://adni.loni.usc.edu/data-samples/adni-data/#AccessData
 2. apply for access through IDA
    apply for data if you haven't alread
-3. > top right login button > input credentials (same as when you applied for data)     
-4. > top right drop down > my account
-5. > top right 3 horizontal bars > search & download
+3. top right login button > input credentials (same as when you applied for data)     
+4. top right drop down > my account
+5. top right 3 horizontal bars > search & download
 6. select data that you want
 
 ## clinical neuropsychological data:
