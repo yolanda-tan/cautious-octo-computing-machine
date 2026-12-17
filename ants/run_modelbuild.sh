@@ -10,9 +10,9 @@ export ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS=24
 
 ./optimized_antsMultivariateTemplateConstruction/twolevel_modelbuild.sh \
 <modelbuild input file> \
---secondlevel-starting-target <mask> \
+--secondlevel-starting-target <file> \
 --secondlevel-starting-target-mask <mask> \
---secondlevel-final-target <mask> \
+--secondlevel-final-target <file> \
 --secondlevel-final-target-mask  <mask> \
 --chunksize-linear 8 \
 --chunksize-nonlinear 8 \
