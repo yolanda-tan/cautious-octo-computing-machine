@@ -1,4 +1,4 @@
-# dirt - dubious item response theory 
+# irt - item response theory 
 
 An item response theory based workflow for creating a unified cognitive functioning scale from various tests and assessments.
 
@@ -483,6 +483,44 @@ For polytomous response category curves, each response category has its own curv
 For dichotmous response category curves, it appears as the classic 2PL curve with two curves: one representing an incorrect (0) answer, while the other represents correct (1). As the probability of answering 0 decreases and the latent score increases, so does the probability of answering 1. 
 
 <br>
+
+## Sources
+
+### Big papers and textbooks
+
+* Embretson, S. E., & Reise, S. P. (2000). *Item response theory for psychologists*. Lawrence Erlbaum Associates. https://doi.org/10.4324/9781410605269
+
+* Hambleton, R. K., & Swaminathan, H. (1985). *Item response theory: Principles and applications*. Springer. https://doi.org/10.1007/978-94-017-1988-9
+
+* Lord, F. M. (1980). *Applications of item response theory to practical testing problems*. Routledge. https://doi.org/10.4324/9780203056615
+
+* Reckase, M. D. (2009). *Multidimensional item response theory*. Springer. https://doi.org/10.1007/978-0-387-89976-3
+
+* Samejima, F. (1969). Estimation of latent ability using a response pattern of graded scores. *Psychometrika*, *34*(Suppl. 1), 1–97. https://doi.org/10.1007/BF03372160
+
+* Samejima, F. (1972). *A general model for free-response data* (Psychometrika Monograph No. 18). Psychometric Society.
+
+* van der Linden, W. J., & Hambleton, R. K. (Eds.). (1997). *Handbook of modern item response theory*. Springer. https://doi.org/10.1007/978-1-4757-2691-6
+
+---
+
+### Applications of IRT
+
+* Crane, P. K., Narasimhalu, K., Gibbons, L. E., Mungas, D. M., Haneuse, S., Larson, E. B., Kuller, L., Hall, K., & van Belle, G. (2008). Item response theory facilitated cocalibrating cognitive tests and reduced bias in estimated rates of decline. *Journal of Clinical Epidemiology*, *61*(10), 1018–1027.e9. https://doi.org/10.1016/j.jclinepi.2007.11.011
+
+* Dorans, N. J. (2000). Equating health status measures with item response theory. *Medical Care*, *38*(9, Suppl.), II87–II98. https://doi.org/10.1097/00005650-200009002-00008
+
+---
+
+### IRT tutorials
+
+* Chalmers, R. P. (2015). *Multidimensional item response theory workshop in R: Day 1* [Workshop slides]. GitHub. https://philchalmers.github.io/mirt/extra/mirt-Workshop-2015_Day-1.pdf
+
+* Smyth, R. (n.d.). *Item response theory for polytomous items* [Lab handout]. Faculty of Health Sciences, Western University. https://www.uwo.ca/fhs/tc/labs/12.PolytomousIRT.pdf
+
+* Zein, R. A., & Akhtar, H. (2024). Getting started with the graded response model: An introduction and tutorial in R. *International Journal of Psychology*, *60*(1), Article e13265. https://doi.org/10.1002/ijop.13265
+
+
 
 # AI Usage Disclosure
 Parts of this repository were developed with help from Claude and Google Gemini
