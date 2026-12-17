@@ -11,28 +11,28 @@
 
 ## clinical neuropsychological data:
 
-> study files (takes you to analysis ready cohort builder)
+study files (takes you to analysis ready cohort builder)
 
-> sidebar > assessments > neuropsychological
+sidebar > assessments > neuropsychological
 
-> select files that you want > download (bottom right)
+select files that you want > download (bottom right)
 
 it should download as a zip file
 
 
 ## demographics and age:
 
-> top bar > search
+top bar > search
 
-> sidebar > subjects
+sidebar > subjects
 
-> select + for Study Entry (should turn into check mark)
+select + for Study Entry (should turn into check mark)
 
-> demographics > select + for PTDEMOG (should turn into check mark
+demographics > select + for PTDEMOG (should turn into check mark
 
-> top bar > downloads > sub top bar > tables
+top bar > downloads > sub top bar > tables
 
-> select PTDEMOG and Study Entry > download (bottom right)
+select PTDEMOG and Study Entry > download (bottom right)
 
 
 ## data dictionary:
